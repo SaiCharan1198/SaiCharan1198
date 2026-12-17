@@ -42,6 +42,9 @@ MSc Cybersecurity graduate from **Dublin Business School ’26**, based in Dubli
 | Cryptography & Forensics Toolkit | Ciphers & investigation |
 | Secure Learning Portal | JWT & OAuth2 |
 
+## 🎓 `MSc research`
+**Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services** — per-login ML risk scoring, behavioural/contextual signals, tiered MFA, ensemble model. Presentation + MSc certificate on [gsaicharan.com](https://gsaicharan.com).
+
 ## 🔗 `connect`
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saicharan-ganipisetty)
 [![Portfolio](https://img.shields.io/badge/gsaicharan.com-F59E0B?style=for-the-badge)](https://gsaicharan.com)
