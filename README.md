@@ -15,13 +15,11 @@
 </p>
 
 ## 🧬 `whoami`
-MSc Cybersecurity graduate from **Dublin Business School ’26**, based in Dublin. BBA + claims risk background, now focused on practical **Governance, Risk & Compliance**.
 
 > My edge: business understanding + risk documentation + cybersecurity — I translate security controls into clear business evidence.
 
 ## 🛤️ `journey`
 - 🎓 MSc Cybersecurity — Dublin Business School, April 2026 (QQI NFQ 9)
-- 💼 Claims & risk management — evidence, documentation, stakeholders
 - 🛡️ Security & risk prevention work in Ireland
 - 🔭 Now: ISO 27001, GRC frameworks, audit evidence, security assurance
 
