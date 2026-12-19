@@ -59,9 +59,9 @@ MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 - Communicate clearly with colleagues and site teams on security and safety matters, with accurate incident and handover reporting.
 
 ### MSc in Cybersecurity — Dublin Business School (2024 – 2025)
-- Thesis: **Forensic Analysis of Insider Threats in Cloud Environments** — a live insider-threat simulation on AWS with forensic analysis using Autopsy / FTK Imager, producing a full evidence chain and report.
-- Dissertation presentation: [Watch on YouTube](https://youtu.be/z4P5uMhWbBg)
-- MSc certificate is held privately and is available to employers on request; it is not published publicly.
+- MSc project: **Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services**
+- Presentation: [Download PPTX](https://gsaicharan.com/Zero-Trust-ML-Risk-Scoring-Project.pptx) · [GitHub repository](https://github.com/SaiCharan1198/Risk-Based-Authentication-System-for-Zero-Trust-GitLab-Security)
+- MSc certificate available on request; it is not published publicly.
 
 <a id="skills"></a>
 ## `$ skills`
@@ -87,8 +87,8 @@ Basic SQL · Git & GitHub · Python basics · HTML/CSS basics
 <a id="projects"></a>
 ## `$ projects`
 
-- **Insider-Threat Forensics on AWS** — simulated an insider attack in a cloud environment and reconstructed the incident from forensic artefacts. [Dissertation presentation](https://youtu.be/z4P5uMhWbBg)
-- **Personal portfolio — gsaicharan.com** — hand-built static site (HTML/CSS/JS, GitHub Pages) with a matrix/terminal theme. [Visit](https://gsaicharan.com) · [Source](https://github.com/SaiCharan1198/SaiCharan1198.github.io)
+- **Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services** — MSc project, Dublin Business School. [Download presentation (PPTX)](https://gsaicharan.com/Zero-Trust-ML-Risk-Scoring-Project.pptx) · [GitHub repository](https://github.com/SaiCharan1198/Risk-Based-Authentication-System-for-Zero-Trust-GitLab-Security)
+- **Personal portfolio — gsaicharan.com** — [Visit](https://gsaicharan.com) · [Source on GitHub](https://github.com/SaiCharan1198/SaiCharan1198.github.io)
 
 <a id="connect"></a>
 ## `$ connect`
