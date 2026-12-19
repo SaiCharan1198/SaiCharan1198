@@ -92,7 +92,11 @@ Clear written and verbal communication · Stakeholder communication · Accurate 
 ## `$ projects`
 
 - **Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services** — MSc project, Dublin Business School. [Download presentation (PPTX)](https://gsaicharan.com/Zero-Trust-ML-Risk-Scoring-Project.pptx) · [GitHub repository](https://github.com/SaiCharan1198/Risk-Based-Authentication-System-for-Zero-Trust-GitLab-Security)
-- **DVWA Penetration Testing Lab** — MSc Penetration Testing and Business Continuity Management group project, Dublin Business School. Tested a deliberately vulnerable web application in a controlled MSc lab for file-upload, reflected XSS and CSRF weaknesses; documented proof-of-concept steps, impact and remediation recommendations. - **Dublin City Hospital Business Continuity & Disaster Recovery Plan** — MSc Penetration Testing and Business Continuity Management group project, Dublin Business School. Developed a ransomware and insider-threat continuity plan covering business impact analysis, risk assessment, incident response, recovery priorities, communications, and training/testing. - **Personal portfolio — gsaicharan.com** — [Visit](https://gsaicharan.com) · [Source on GitHub](https://github.com/SaiCharan1198/SaiCharan1198.github.io)
+- **DVWA Penetration Testing Lab** — MSc Penetration Testing and Business Continuity Management group project, Dublin Business School. Tested a deliberately vulnerable web application in a controlled MSc lab for file-upload, reflected XSS and CSRF weaknesses; documented proof-of-concept steps, impact and remediation recommendations.
+
+- **Dublin City Hospital Business Continuity & Disaster Recovery Plan** — MSc Penetration Testing and Business Continuity Management group project, Dublin Business School. Developed a ransomware and insider-threat continuity plan covering business impact analysis, risk assessment, incident response, recovery priorities, communications, and training/testing.
+
+- **Personal portfolio — gsaicharan.com** — [Visit](https://gsaicharan.com) · [Source on GitHub](https://github.com/SaiCharan1198/SaiCharan1198.github.io)
 - **Tom and Jerry Cybersecurity Challenge — CTF VM** (MSc Organisational and Societal Cybersecurity group project, Dublin Business School) — Designed a Capture The Flag virtual machine in Ubuntu with user access levels, hidden flags and hints, and privilege-escalation challenges using SUID and sudo misconfigurations; packaged as an OVA for VMware.
 
 <a id="connect"></a>
