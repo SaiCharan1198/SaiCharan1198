@@ -48,7 +48,13 @@ Dublin, Ireland | Stamp 1G | Open to Trust & Safety / GRC roles
 ## <span id="journey">🛣️ Journey</span>
 
 - 🎓 **MSc Cybersecurity — Dublin Business School, April 2026** (QQI NFQ 9)
-- 🛡️ **Trust, Safety & Risks Operations Analyst — GreenByte Technologies, Hyderabad, Mar 2023 – Sep 2024:** reviewed user-reported content, identified harmful content and made evidence-based removal, warning and escalation decisions
+- 🛡️ **Trust, Safety & Risks Operations Analyst — GreenByte Technologies, Hyderabad, Mar 2023 – Sep 2024:** 
+  - Investigated suspicious user behaviour and policy violations across user-reported posts, comments, images and videos.
+  - Identified harassment, hate speech, bullying, scams and inappropriate content, assessing the available evidence and risk before taking enforcement action.
+  - Applied risk-based decisions, including content removal, account warnings and escalation of complex cases through established procedures.
+  - Monitored suspicious activity and recurring harmful-content patterns to support safer platform operations.
+  - Maintained clear, audit-ready case documentation of evidence, decisions and escalation outcomes.
+  - Worked with team members to apply platform policies consistently and improve user safety.
 - 🔐 **PSA Licensed Security & Risk Prevention Officer — Bidvest Noonan, assigned to Amazon Logistics, Dublin, Jan 2025 – Present**
 - 🔭 **Now:** learning ISO 27001 / GRC in practice — risk assessment, audit evidence and security assurance
 
