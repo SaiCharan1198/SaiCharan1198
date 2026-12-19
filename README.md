@@ -24,14 +24,14 @@
 </p>
 
 <div align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=800&lines=Trust%2C+Safety+Analyst+%7C+MSc+Cybersecurity+%7C+GRC;Evidence-based+policy+enforcement+and+risk+decisions;ISO+27001+%7C+Audit+evidence+%7C+Security+assurance" alt="Typing SVG" /></a>
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=22C55E&center=true&vCenter=true&width=800&lines=Trust%2C+Safety+%26+Risks+Operations+Analyst+%7C+MSc+Cybersecurity+%7C+GRC;Evidence-based+policy+enforcement+and+risk+decisions;ISO+27001+%7C+Audit+evidence+%7C+Security+assurance" alt="Typing SVG" /></a>
 </div>
 
 ## <span id="whoami">👋 whoami</span>
 
 ```text
 $ whoami
-Sai Charan Ganipisetty — Trust, Safety Analyst, MSc Cybersecurity, GRC
+Sai Charan Ganipisetty — Trust, Safety & Risks Operations Analyst, MSc Cybersecurity, GRC
 
 $ ./sai --edge
 Trust & Safety policy enforcement + physical risk prevention + cybersecurity
@@ -48,7 +48,7 @@ Dublin, Ireland | Stamp 1G | Open to Trust & Safety / GRC roles
 ## <span id="journey">🛣️ Journey</span>
 
 - 🎓 **MSc Cybersecurity — Dublin Business School, April 2026** (QQI NFQ 9)
-- 🛡️ **Trust, Safety Analyst — GreenByte Technologies, Hyderabad, Mar 2023 – Sep 2024:** reviewed user-reported content, identified harmful content and made evidence-based removal, warning and escalation decisions
+- 🛡️ **Trust, Safety & Risks Operations Analyst — GreenByte Technologies, Hyderabad, Mar 2023 – Sep 2024:** reviewed user-reported content, identified harmful content and made evidence-based removal, warning and escalation decisions
 - 🔐 **PSA Licensed Security & Risk Prevention Officer — Bidvest Noonan, assigned to Amazon Logistics, Dublin, Jan 2025 – Present**
 - 🔭 **Now:** learning ISO 27001 / GRC in practice — risk assessment, audit evidence and security assurance
 
