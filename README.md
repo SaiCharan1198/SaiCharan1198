@@ -17,7 +17,7 @@
 <h1 align="center">Sai Charan Ganipisetty</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00FF9C&center=true&vCenter=true&width=720&lines=Trust%2C+Safety+%26+Risks+Operations+Analyst;MSc+Cybersecurity;Trust+%26+Safety+%7C+Risk+Operations+%7C+Security;Dublin%2C+Ireland" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Trust%2C+Safety+%26+Risks+Operations+Analyst;MSc+Cybersecurity;Trust+%26+Safety+%7C+Risk+Operations+%7C+Security;Dublin%2C+Ireland" alt="Typing intro" />
 </p>
 
 <a id="whoami"></a>
@@ -32,6 +32,7 @@ Trust & Safety, risk operations and security roles
 
 $ status
 Based in Dublin, Ireland, on Stamp 1G
+3+ years in cyber and security operations
 ```
 
 <a id="journey"></a>
@@ -83,6 +84,9 @@ Digital forensics basics · Evidence handling
 
 **Technical**  
 Basic SQL · Git & GitHub · Python basics · HTML/CSS basics
+
+**Communication**  
+Clear written and verbal communication · Stakeholder communication · Accurate reporting
 
 <a id="projects"></a>
 ## `$ projects`
