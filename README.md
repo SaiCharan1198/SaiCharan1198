@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg?v=soc2" alt="Sai Charan — terminal banner" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/SaiCharan1198/SaiCharan1198/main/banner.svg?v=soc2" alt="Sai Charan — terminal banner" width="100%"></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/CURRENTLY_OPEN_TO_TRUST_%26_SAFETY_ROLES-0EA5E9?style=for-the-badge" />
