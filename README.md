@@ -75,8 +75,11 @@ CCTV monitoring · Access control · Incident reporting · Loss prevention suppo
 **Governance & Risk**  
 Risk assessment · Root-cause analysis · Control-gap identification · Compliance documentation
 
+**Digital Forensics**  
+Digital forensics basics · Evidence handling · Investigation basics (MSc)
+
 **Technical**  
-AWS (forensic lab) · Autopsy / FTK Imager · Linux · Basic SQL · Git & GitHub
+Basic SQL (Advanced Databases) · Git & GitHub · HTML/CSS basics · Python basics
 
 <a id="projects"></a>
 ## `$ projects`
