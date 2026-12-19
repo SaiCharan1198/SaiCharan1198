@@ -70,16 +70,19 @@ MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 Policy enforcement · Spam & fake-account detection · Escalation handling · Audit-ready documentation
 
 **Security Operations**  
-CCTV monitoring · Access control · Incident reporting · Loss prevention support
+CCTV monitoring · Access management · Incident reporting · Loss prevention support
 
 **Governance & Risk**  
 Risk assessment · Root-cause analysis · Control-gap identification · Compliance documentation
 
+**MSc Cybersecurity**  
+Network Security basics · Cryptography basics · Business Continuity · Organisational Cybersecurity
+
 **Digital Forensics**  
-Digital forensics basics · Evidence handling · Investigation basics (MSc)
+Digital forensics basics · Evidence handling
 
 **Technical**  
-Basic SQL (Advanced Databases) · Git & GitHub · HTML/CSS basics · Python basics
+Basic SQL · Git & GitHub · Python basics · HTML/CSS basics
 
 <a id="projects"></a>
 ## `$ projects`
