@@ -44,7 +44,7 @@ Platform safety   ->  Security & risk prevention
 MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 ```
 
-### GreenByte Technologies — Trust, Safety & Risks Operations Analyst, Hyderabad (Dec 2022 – Feb 2024)
+### GreenByte Technologies — Trust, Safety & Risks Operations Analyst, Hyderabad (Mar 2023 – Sep 2024)
 - Monitored users, accounts and email activity for suspicious behaviour and potential security risks.
 - Investigated policy violations and took risk-based enforcement action or escalated cases through established procedures.
 - Identified spam and fake-account patterns to support platform integrity and user safety.
@@ -53,13 +53,13 @@ MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 - Maintained clear, audit-ready case documentation to support compliance and review.
 - Reported emerging trends and patterns to help improve detection and prevention.
 
-### Bidvest Noonan, assigned to Amazon Logistics — Dublin (Mar 2025 – Present)
+### Bidvest Noonan, assigned to Amazon Logistics — Dublin (Jan 2025 – Present)
 - Monitor CCTV and site activity to identify security, safety and loss-prevention concerns.
 - Manage access by checking who should enter and leave, where they are authorised to go, and the level and area of access permitted.
 - Raise tickets and report incidents and concerns to the Loss Prevention (LP) team.
 - Communicate clearly with colleagues and site teams on security and safety matters, with accurate incident and handover reporting.
 
-### MSc in Cybersecurity — Dublin Business School (2024 – 2025)
+### MSc in Cybersecurity — Dublin Business School (Awarded Apr 2026)
 - MSc project: **Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services**
 - Presentation: [Download PPTX](https://gsaicharan.com/Zero-Trust-ML-Risk-Scoring-Project.pptx) · [GitHub repository](https://github.com/SaiCharan1198/Risk-Based-Authentication-System-for-Zero-Trust-GitLab-Security)
 - MSc certificate available on request; it is not published publicly.
