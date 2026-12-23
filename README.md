@@ -54,12 +54,13 @@ MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 - Reported emerging trends and patterns to help improve detection and prevention.
 
 ### Bidvest Noonan, assigned to Amazon Logistics — Dublin (Jan 2025 – Present)
-- Monitor CCTV and site activity to identify security, safety and loss-prevention concerns.
-- Manage access by checking who should enter and leave, where they are authorised to go, and the level and area of access permitted.
-- Raise tickets and report incidents and concerns to the Loss Prevention (LP) team.
-- Communicate clearly with colleagues and site teams on security and safety matters, with accurate incident and handover reporting.
+- Monitor access events, alarms and video surveillance to identify unauthorised access, policy breaches and security risks.
+- Review access reports to verify who accessed restricted areas, when, and whether access was authorised.
+- Handle video review and investigation requests through the internal ticketing system, documenting findings and escalating concerns to the Loss Prevention team.
+- Enforce access control procedures, including badge/cardholder checks and visitor management, verifying authorisation, access levels and permitted areas.
+- Maintain accurate incident, investigation and handover records to support audit and management review.
+- Use access control, alarm monitoring and video management systems as part of daily security operations.
 
-### MSc in Cybersecurity — Dublin Business School (Awarded Apr 2026)
 - MSc project: **Machine Learning-Assisted Risk Scoring for Zero Trust Access Control in GitLab-Managed Services**
 - Presentation: [Download PPTX](https://gsaicharan.com/Zero-Trust-ML-Risk-Scoring-Project.pptx) · [GitHub repository](https://github.com/SaiCharan1198/Risk-Based-Authentication-System-for-Zero-Trust-GitLab-Security)
 - MSc certificate available on request; it is not published publicly.
