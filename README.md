@@ -78,13 +78,13 @@ CCTV monitoring · Access management · Incident reporting · Loss prevention su
 Risk assessment · Root-cause analysis · Control-gap identification · Compliance documentation
 
 **MSc Cybersecurity**  
-Network Security basics · Cryptography basics · Business Continuity · Organisational Cybersecurity
+Network Security basics · Cryptography basics · Business Continuity & Disaster Recovery · Network segmentation/VLAN concepts · Zero Trust concepts · Organisational Cybersecurity
 
 **Digital Forensics**  
-Digital forensics basics · Evidence handling
+Digital forensics basics/chain of custody · Evidence handling
 
 **Technical**  
-Basic SQL · Git & GitHub · Python basics · HTML/CSS basics
+Basic SQL · Git & GitHub · Python basics · Web application security testing basics (Burp Suite, Nmap) · CVSS · Application security testing process (SAST/DAST concepts, OWASP ZAP basics) · CTF/lab security concepts · HTML/CSS basics
 
 **Communication**  
 Clear written and verbal communication · Stakeholder communication · Accurate reporting
