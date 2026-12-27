@@ -53,7 +53,7 @@ MSc Cybersecurity ->  Trust & Safety / risk operations / security roles
 - Maintained clear, audit-ready case documentation to support compliance and review.
 - Reported emerging trends and patterns to help improve detection and prevention.
 
-### Bidvest Noonan, assigned to Amazon Logistics — Dublin (Jan 2025 – Present)
+### Bidvest Noonan, assigned to Amazon Logistics — PSA Licensed Security & Risk Prevention Officer — Dublin (Jan 2025 – Present)
 - Monitor access events, alarms and video surveillance to identify unauthorised access, policy breaches and security risks.
 - Review access reports to verify who accessed restricted areas, when, and whether access was authorised.
 - Handle video review and investigation requests through the internal ticketing system, documenting findings and escalating concerns to the Loss Prevention team.
