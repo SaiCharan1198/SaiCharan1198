@@ -110,3 +110,7 @@ Clear written and verbal communication · Stakeholder communication · Accurate 
 </p>
 
 <p align="center"><sub>Dublin, Ireland · Trust & Safety · Risk operations · Security</sub></p>
+
+## About
+
+MSc Cybersecurity graduate with a rare blend of online platform safety, physical security and risk operations experience across India and Ireland. At GreenByte Technologies, Hyderabad, investigated policy violations, suspicious user and account activity, spam and fake-account patterns, applying evidence-based enforcement and escalating high-risk cases to Security, Legal and Policy teams. Currently a PSA Licensed Security & Risk Prevention Officer with Bidvest Noonan, assigned to Amazon Logistics in Dublin, monitoring access events, alarms and video surveillance, reviewing access reports, handling investigation requests and maintaining audit-ready incident and handover records. This front-line experience in access control, policy enforcement, incident handling, documentation and escalation is now being directed toward Governance, Risk and Compliance, with practical learning in ISO 27001, ITGC, risk assessment, controls and audit evidence. Recognised for calm judgement under pressure, clear reporting and a strong sense of accountability — ready to contribute to Trust & Safety, risk operations, security assurance and entry-level GRC teams in Ireland.
